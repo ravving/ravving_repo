@@ -24,6 +24,11 @@ ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 VERSION_RE = re.compile(r"^[0-9]+(\.[0-9]+){0,2}$")
 FILE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._·-]{0,127}$")
 ASSET_FILE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._-]{0,127}\.(sf2|sf3)$")
+# what a soundfont is and where it files in ravving (data/soundfonts.json there): the folder it
+# lands in is its family's, the genre and maker are the pickers' filters
+FAMILIES = ["KITS", "PERCUSSION", "BASS", "KEYS", "SYNTH", "STRINGS", "ORCHESTRAL", "GUITAR", "VOCAL", "SFX", "GM"]
+GENRES = ["HIP HOP · TRAP", "SOUL · R&B", "HOUSE · TECHNO", "BASS · BREAKS", "POP", "ROCK · PUNK", "METAL", "JAZZ · BLUES", "LATIN",
+          "WORLD · REGGAE", "FOLK · COUNTRY", "CLASSICAL · CINEMATIC", "AMBIENT · DOWNTEMPO", "GENERAL", "NOVELTY"]
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
 STRING_LIMITS = {"name": 64, "about": 240, "author": 64, "license": 64}
 PRESET_LIMIT = 256 * 1024
@@ -52,7 +57,7 @@ def check_meta(meta, entry_dir, errors):
     for key in ("id", "type", "name", "version"):
         if key not in meta:
             fail(errors, entry, f"meta.json lacks {key}")
-    allowed = {"id", "type", "name", "about", "author", "version", "license", "tags", "minAppVersion", "files", "asset"}
+    allowed = {"id", "type", "name", "about", "author", "version", "license", "tags", "minAppVersion", "files", "asset", "family", "genre", "maker"}
     for key in meta:
         if key not in allowed:
             fail(errors, entry, f"meta.json has an unknown key: {key}")
@@ -170,9 +175,19 @@ def check_files(meta, entry_dir, errors):
             fail(errors, entry, "a soundfont names its release asset")
         if files or present:
             fail(errors, entry, "a soundfont's file is attached to a release, not committed")
+        for key, values in (("family", FAMILIES), ("genre", GENRES)):
+            if key not in meta:
+                fail(errors, entry, f"a soundfont says its {key}")
+            elif meta[key] not in values:
+                fail(errors, entry, f"{key} {meta[key]!r} is not one of {', '.join(values)}")
+        if not isinstance(meta.get("maker"), str) or not meta["maker"].strip():
+            fail(errors, entry, "a soundfont names its maker (the machine or instrument sampled, else the font's author)")
         return
     if "asset" in meta:
         fail(errors, entry, "only a soundfont has an asset")
+    for key in ("family", "genre", "maker"):
+        if key in meta:
+            fail(errors, entry, f"only a soundfont has a {key}")
     if not files:
         return fail(errors, entry, "files names what the entry ships")
     for name in files:

@@ -211,7 +211,7 @@ def main():
     for entry_dir in validate.entries([]):
         meta = validate.read_json(entry_dir / "meta.json")
         kind = entry_dir.parent.name
-        listed = {key: meta[key] for key in ("id", "type", "name", "about", "author", "version", "license", "tags", "minAppVersion") if key in meta}
+        listed = {key: meta[key] for key in ("id", "type", "name", "about", "author", "version", "license", "tags", "minAppVersion", "family", "genre", "maker") if key in meta}
         files = []
         if meta["type"] == "soundfont":
             asset = meta["asset"]
