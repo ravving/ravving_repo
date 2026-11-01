@@ -1,0 +1,24 @@
+{
+  "id": "hi-fi-toy-keyboard",
+  "type": "soundfont",
+  "name": "Hi-Fi Toy Keyboard",
+  "about": "A cheap-keyboard sound set for lo-fi pop: 70 instruments and two kits, from CC0 samples (Karoryfer, VCSL, VSCO 2 CE, FreePats).",
+  "author": "Yingchun Soul",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "toy",
+    "lo-fi",
+    "keyboard",
+    "kits"
+  ],
+  "family": "GM",
+  "genre": "POP",
+  "maker": "Yingchun Soul",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "Hi-Fi Toy Keyboard.sf2",
+    "size": 8961276,
+    "sha256": "72fb178fded7a1195392fe961708c8559ea33b92ba0f0d623a0bdbe8a9f79ec8"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sp-dog",
+  "type": "soundfont",
+  "name": "SP Dog",
+  "about": "One real dog's bark across the keys, recorded by Simone Piervergili: play a bark melody.",
+  "author": "Simone Piervergili",
+  "version": "1.0.0",
+  "license": "LicenseRef-public-domain",
+  "tags": [
+    "dog",
+    "bark",
+    "novelty"
+  ],
+  "family": "SFX",
+  "genre": "NOVELTY",
+  "maker": "Piervergili",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "SP_Dog.sf2",
+    "size": 81984,
+    "sha256": "ac7e249189cc594d4dc30763834a167ac969e91ffd63e0db5d94a6b77d01187b"
+  }
+}

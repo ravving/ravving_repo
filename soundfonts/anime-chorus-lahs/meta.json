@@ -1,0 +1,23 @@
+{
+  "id": "anime-chorus-lahs",
+  "type": "soundfont",
+  "name": "Anime Chorus Lahs",
+  "about": "A sung \"lah\" chorus made with ZynAddSubFX, free of Vocaloid sources: anime-style choir stabs and pads.",
+  "author": "Yingchun Soul",
+  "version": "1.0.0",
+  "license": "LicenseRef-public-domain",
+  "tags": [
+    "choir",
+    "voice",
+    "lah"
+  ],
+  "family": "VOCAL",
+  "genre": "POP",
+  "maker": "Yingchun Soul",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "AnimeChorusLahs_2.sf2",
+    "size": 781810,
+    "sha256": "5d67992c7910178e94af6d04f834c5856841a5b3bcbfabd37eb51ab18a459fee"
+  }
+}

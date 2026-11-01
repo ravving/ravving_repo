@@ -1,0 +1,23 @@
+{
+  "id": "body-snaps",
+  "type": "soundfont",
+  "name": "Body Snaps",
+  "about": "Finger snaps, hand claps and finger claps to play on a drum row or as a melody.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "snaps",
+    "claps",
+    "body percussion"
+  ],
+  "family": "PERCUSSION",
+  "genre": "SOUL · R&B",
+  "maker": "ravving",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "Body Snaps.sf2",
+    "size": 1771566,
+    "sha256": "1b72dd10f04cf7702a63b5e35d931db41240ffde819820da7e21e9a73485d252"
+  }
+}

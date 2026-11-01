@@ -1,0 +1,23 @@
+{
+  "id": "wurlitzer-ep200",
+  "type": "soundfont",
+  "name": "Wurlitzer EP200",
+  "about": "Greg Sullivan's sampled Wurlitzer EP200 electric piano: 70s soul colour. By Greg Sullivan, mapped by kinwie, CC BY 3.0.",
+  "author": "Greg Sullivan",
+  "version": "1.0.0",
+  "license": "CC-BY-3.0",
+  "tags": [
+    "electric piano",
+    "wurlitzer",
+    "soul"
+  ],
+  "family": "KEYS",
+  "genre": "SOUL · R&B",
+  "maker": "Wurlitzer",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "Wurlitzer EP200.sf2",
+    "size": 8872950,
+    "sha256": "f2530e5975f2cce13d19128e36184aa9e7e9490b9836c680ff4c9e29f1bd2ebf"
+  }
+}

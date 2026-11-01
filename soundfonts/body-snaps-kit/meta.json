@@ -1,0 +1,24 @@
+{
+  "id": "body-snaps-kit",
+  "type": "soundfont",
+  "name": "Body Snaps Kit",
+  "about": "A drum kit of body percussion: finger snaps on the snare, hand claps, pinky snaps as hats. For R&B and neo-soul grooves.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "kit",
+    "snaps",
+    "claps",
+    "body percussion"
+  ],
+  "family": "KITS",
+  "genre": "SOUL · R&B",
+  "maker": "ravving",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "Body Snaps Kit.sf2",
+    "size": 1655092,
+    "sha256": "566c1bf61bc3633c61e99d28873fddf88ed16c24a04d91cbb26aa79066463e6b"
+  }
+}

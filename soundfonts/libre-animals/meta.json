@@ -1,0 +1,22 @@
+{
+  "id": "libre-animals",
+  "type": "soundfont",
+  "name": "Libre Animals",
+  "about": "Four presets of playable animal sounds from NeoSoundFonts, for silly melodies.",
+  "author": "NeoSoundFonts",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "animals",
+    "novelty"
+  ],
+  "family": "KEYS",
+  "genre": "NOVELTY",
+  "maker": "NeoSoundFonts",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "LibreAnimals.sf2",
+    "size": 709440,
+    "sha256": "f1d2917567b52776ce7059e1799da2d99eed7b6378a4eb53f61f95b3f0938ddd"
+  }
+}

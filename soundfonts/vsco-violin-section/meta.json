@@ -1,0 +1,23 @@
+{
+  "id": "vsco-violin-section",
+  "type": "soundfont",
+  "name": "VSCO Violin Section",
+  "about": "A sampled violin section from Versilian Studios' VSCO 2 Community Edition, for soft strings under chords.",
+  "author": "Versilian Studios",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "violins",
+    "strings",
+    "orchestral"
+  ],
+  "family": "STRINGS",
+  "genre": "CLASSICAL · CINEMATIC",
+  "maker": "VSCO",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "VSCO Violin Section.sf2",
+    "size": 22984618,
+    "sha256": "c7617d19839a9aa4b6d0a2df68bf030a02619d907cdfac71c12fed07bc9aa954"
+  }
+}

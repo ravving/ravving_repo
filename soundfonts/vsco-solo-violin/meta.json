@@ -1,0 +1,23 @@
+{
+  "id": "vsco-solo-violin",
+  "type": "soundfont",
+  "name": "VSCO Solo Violin",
+  "about": "A sampled solo violin from Versilian Studios' VSCO 2 Community Edition, for leads and melodies.",
+  "author": "Versilian Studios",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "violin",
+    "strings",
+    "orchestral"
+  ],
+  "family": "STRINGS",
+  "genre": "CLASSICAL · CINEMATIC",
+  "maker": "VSCO",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "VSCO Solo Violin.sf2",
+    "size": 37182076,
+    "sha256": "ca046ebb3b108a3f11c22c82317b2f6db911ddd2521137fd30950fa9dcbdbf02"
+  }
+}

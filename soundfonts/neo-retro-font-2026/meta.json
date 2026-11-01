@@ -1,0 +1,23 @@
+{
+  "id": "neo-retro-font-2026",
+  "type": "soundfont",
+  "name": "NeoRetroFont 2026",
+  "about": "Seven retro synth presets from NeoSoundFonts.",
+  "author": "NeoSoundFonts",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "synth",
+    "retro",
+    "80s"
+  ],
+  "family": "SYNTH",
+  "genre": "POP",
+  "maker": "NeoSoundFonts",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "NeoRetroFont2026.sf2",
+    "size": 5043828,
+    "sha256": "5fcd35fa2b170dc60481628f3672b79a8cc3ba7d978d856cbe6c4a2d609ba2b8"
+  }
+}

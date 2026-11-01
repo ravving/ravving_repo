@@ -1,0 +1,23 @@
+{
+  "id": "fxkit",
+  "type": "soundfont",
+  "name": "FXKit",
+  "about": "126 sound effects across the keys: guns, monsters, screams, cars, weather and a few animals. By Annie Producciones, CC BY 3.0.",
+  "author": "Annie Producciones",
+  "version": "1.0.0",
+  "license": "CC-BY-3.0",
+  "tags": [
+    "sfx",
+    "effects",
+    "animals"
+  ],
+  "family": "SFX",
+  "genre": "NOVELTY",
+  "maker": "Annie Producciones",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "FXKit.sf2",
+    "size": 21597536,
+    "sha256": "bea129511511f3217a21f986a55485d48db396aba2251f65941148c79385babd"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "generaluser-gs",
+  "type": "soundfont",
+  "name": "GeneralUser GS 1.471",
+  "about": "A complete General MIDI and GS bank by S. Christian Collins: every GM instrument plus its drum kits, balanced and small enough for the device.",
+  "author": "S. Christian Collins",
+  "version": "1.0.0",
+  "license": "LicenseRef-GeneralUser-GS-2.0",
+  "tags": [
+    "general midi",
+    "gs",
+    "bank",
+    "kits"
+  ],
+  "family": "GM",
+  "genre": "GENERAL",
+  "maker": "S. Christian Collins",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "GeneralUser GS v1.471.sf2",
+    "size": 31281186,
+    "sha256": "f45b6b4a68b6bf3d792fcbb6d7de24dc701a0f89c5900a21ef3aaece993b839a"
+  }
+}

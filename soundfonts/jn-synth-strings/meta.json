@@ -1,0 +1,23 @@
+{
+  "id": "jn-synth-strings",
+  "type": "soundfont",
+  "name": "JN Synth Strings",
+  "about": "Juno-style synth strings: a warm, slow ensemble for chords.",
+  "author": "Yingchun Soul",
+  "version": "1.0.0",
+  "license": "WTFPL",
+  "tags": [
+    "strings",
+    "synth",
+    "juno"
+  ],
+  "family": "STRINGS",
+  "genre": "POP",
+  "maker": "Yingchun Soul",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "JN_Synth_Strings.sf2",
+    "size": 335754,
+    "sha256": "67eae48c882121d49c33db29640bd1d546233938e35b9b5043f9b5e651bc048d"
+  }
+}

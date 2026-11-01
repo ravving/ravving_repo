@@ -1,0 +1,23 @@
+{
+  "id": "future-prospect-2027",
+  "type": "soundfont",
+  "name": "Future Prospect Soundbank 2027",
+  "about": "Six synth presets from NeoSoundFonts, among them soft chillwave pads.",
+  "author": "NeoSoundFonts",
+  "version": "1.0.0",
+  "license": "LicenseRef-public-domain",
+  "tags": [
+    "synth",
+    "pads",
+    "leads"
+  ],
+  "family": "SYNTH",
+  "genre": "POP",
+  "maker": "NeoSoundFonts",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "Future Prospect Soundbank 2027.sf2",
+    "size": 5887234,
+    "sha256": "a8ad396f9a203ef60197677cae6ad642899b8331a6cddc2d5a0d63b9d8734058"
+  }
+}

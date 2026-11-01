@@ -1,0 +1,23 @@
+{
+  "id": "sp-voice-oohs",
+  "type": "soundfont",
+  "name": "SP Voice Oohs",
+  "about": "Simone Piervergili's sung \"ooh\" voices: a soft choir for chords and pads.",
+  "author": "Simone Piervergili",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "choir",
+    "voice",
+    "ooh"
+  ],
+  "family": "VOCAL",
+  "genre": "CLASSICAL · CINEMATIC",
+  "maker": "Piervergili",
+  "asset": {
+    "release": "soundfonts-1",
+    "file": "SP Voice Oohs.sf2",
+    "size": 7489670,
+    "sha256": "50a14ef742bc57c1cf408cae1037cfeae0d60100ca5ab16905e3fb47eb6eddee"
+  }
+}
