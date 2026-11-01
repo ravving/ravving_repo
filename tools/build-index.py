@@ -215,7 +215,9 @@ def main():
         files = []
         if meta["type"] == "soundfont":
             asset = meta["asset"]
-            files.append({"path": asset["file"], "url": RELEASES + asset["release"] + "/" + asset["file"], "size": asset["size"], "sha256": asset["sha256"]})
+            # GitHub names an uploaded asset with its spaces as dots; the file keeps its own name
+            hosted = urllib.parse.quote(asset["file"].replace(" ", "."))
+            files.append({"path": asset["file"], "url": RELEASES + asset["release"] + "/" + hosted, "size": asset["size"], "sha256": asset["sha256"]})
         elif meta["type"] == "pack":
             name = meta["id"] + ".zip"
             target = site / "packs" / name
