@@ -1,163 +1,163 @@
 {
-  "about": "a record that will not play straight: slices bounce, crush, run backwards and lock into loops on the beat",
-  "group": "echo",
-  "id": "locked-groove",
-  "level": -1,
-  "modes": [
-    "guitar",
-    "voice",
-    "line"
-  ],
-  "name": "LOCKED GROOVE",
-  "pedals": [
-    {
-      "knobs": {
-        "THRESHOLD": 0.25
-      },
-      "on": true,
-      "pedal": "gate"
-    },
-    {
-      "knobs": {
-        "DUTY": 0.35,
-        "MIX": 1,
-        "PATTERN": 0.2
-      },
-      "name": "SKIP",
-      "on": true,
-      "pedal": "slice-dual",
-      "scenes": [
+    "about": "a record that will not play straight: slices bounce, crush, run backwards and lock into loops on the beat",
+    "group": "echo",
+    "id": "locked-groove",
+    "level": -1,
+    "modes": [
+        "guitar",
+        "voice",
+        "line"
+    ],
+    "name": "LOCKED GROOVE",
+    "pedals": [
         {
-          "knobs": {
-            "DUTY": 0.35,
-            "MIX": 1,
-            "PATTERN": 0.2
-          },
-          "on": true
+            "knobs": {
+                "THRESHOLD": 0.25
+            },
+            "on": true,
+            "pedal": "gate"
         },
         {
-          "knobs": {
-            "DUTY": 0.35,
-            "MIX": 1,
-            "PATTERN": 0.2
-          },
-          "on": false
+            "knobs": {
+                "DUTY": 0.35,
+                "MIX": 1,
+                "PATTERN": 0.2
+            },
+            "name": "SKIP",
+            "on": true,
+            "pedal": "slice-dual",
+            "scenes": [
+                {
+                    "knobs": {
+                        "DUTY": 0.35,
+                        "MIX": 1,
+                        "PATTERN": 0.2
+                    },
+                    "on": true
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.35,
+                        "MIX": 1,
+                        "PATTERN": 0.2
+                    },
+                    "on": false
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.35,
+                        "MIX": 1,
+                        "PATTERN": 0.2
+                    },
+                    "on": false
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.5,
+                        "MIX": 0.9,
+                        "PATTERN": 0.8
+                    },
+                    "on": true
+                }
+            ]
         },
         {
-          "knobs": {
-            "DUTY": 0.35,
-            "MIX": 1,
-            "PATTERN": 0.2
-          },
-          "on": false
+            "colour": "#26232b",
+            "knobs": {
+                "DUTY": 0.5,
+                "MIX": 1,
+                "PATTERN": 0.429
+            },
+            "name": "LOCKED GROOVE",
+            "on": false,
+            "pedal": "slice-fx",
+            "scenes": [
+                {
+                    "knobs": {
+                        "DUTY": 0.5,
+                        "MIX": 1,
+                        "PATTERN": 0.429
+                    },
+                    "on": false
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.5,
+                        "MIX": 1,
+                        "PATTERN": 0.429
+                    },
+                    "on": true
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.8,
+                        "MIX": 0.75,
+                        "PATTERN": 0.714
+                    },
+                    "on": true
+                },
+                {
+                    "knobs": {
+                        "DUTY": 0.45,
+                        "MIX": 0.8,
+                        "PATTERN": 0.857
+                    },
+                    "on": true
+                }
+            ],
+            "sticker": "sticker-vinyl-girl"
         },
         {
-          "knobs": {
-            "DUTY": 0.5,
-            "MIX": 0.9,
-            "PATTERN": 0.8
-          },
-          "on": true
+            "knobs": {
+                "MIX": 0.55,
+                "REPEATS": 0.45,
+                "TIME": 0.667
+            },
+            "on": false,
+            "pedal": "reverse",
+            "scenes": [
+                {
+                    "knobs": {
+                        "MIX": 0.55,
+                        "REPEATS": 0.45,
+                        "TIME": 0.667
+                    },
+                    "on": false
+                },
+                {
+                    "knobs": {
+                        "MIX": 0.55,
+                        "REPEATS": 0.45,
+                        "TIME": 0.667
+                    },
+                    "on": false
+                },
+                {
+                    "knobs": {
+                        "MIX": 0.55,
+                        "REPEATS": 0.45,
+                        "TIME": 0.667
+                    },
+                    "on": true
+                },
+                {
+                    "knobs": {
+                        "MIX": 0.35,
+                        "REPEATS": 0.3,
+                        "TIME": 0
+                    },
+                    "on": true
+                }
+            ]
+        },
+        {
+            "knobs": {
+                "DECAY": 0.35,
+                "MIX": 0.25,
+                "TONE": 0.6
+            },
+            "on": true,
+            "pedal": "plate"
         }
-      ]
-    },
-    {
-      "colour": "#26232b",
-      "knobs": {
-        "DUTY": 0.5,
-        "MIX": 1,
-        "PATTERN": 0.429
-      },
-      "name": "LOCKED GROOVE",
-      "on": false,
-      "pedal": "slice-fx",
-      "scenes": [
-        {
-          "knobs": {
-            "DUTY": 0.5,
-            "MIX": 1,
-            "PATTERN": 0.429
-          },
-          "on": false
-        },
-        {
-          "knobs": {
-            "DUTY": 0.5,
-            "MIX": 1,
-            "PATTERN": 0.429
-          },
-          "on": true
-        },
-        {
-          "knobs": {
-            "DUTY": 0.8,
-            "MIX": 0.75,
-            "PATTERN": 0.714
-          },
-          "on": true
-        },
-        {
-          "knobs": {
-            "DUTY": 0.45,
-            "MIX": 0.8,
-            "PATTERN": 0.857
-          },
-          "on": true
-        }
-      ],
-      "sticker": "sticker-vinyl-girl"
-    },
-    {
-      "knobs": {
-        "MIX": 0.55,
-        "REPEATS": 0.45,
-        "TIME": 0.667
-      },
-      "on": false,
-      "pedal": "reverse",
-      "scenes": [
-        {
-          "knobs": {
-            "MIX": 0.55,
-            "REPEATS": 0.45,
-            "TIME": 0.667
-          },
-          "on": false
-        },
-        {
-          "knobs": {
-            "MIX": 0.55,
-            "REPEATS": 0.45,
-            "TIME": 0.667
-          },
-          "on": false
-        },
-        {
-          "knobs": {
-            "MIX": 0.55,
-            "REPEATS": 0.45,
-            "TIME": 0.667
-          },
-          "on": true
-        },
-        {
-          "knobs": {
-            "MIX": 0.35,
-            "REPEATS": 0.3,
-            "TIME": 0
-          },
-          "on": true
-        }
-      ]
-    },
-    {
-      "knobs": {
-        "DECAY": 0.35,
-        "MIX": 0.25,
-        "TONE": 0.6
-      },
-      "on": true,
-      "pedal": "plate"
-    }
-  ]
+    ]
 }

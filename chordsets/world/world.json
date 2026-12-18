@@ -1,243 +1,61 @@
 {
-  "id": "world",
-  "name": "WORLD",
-  "about": "Salsa montunos, flamenco guitar, highlife's ringing triads and a folk drone under every chord.",
-  "version": 1,
-  "sets": [
-    {
-      "id": "montuno",
-      "name": "Montuno",
-      "group": "WORLD",
-      "about": "Salsa piano: triads with the root doubled an octave up, and V always a dominant seventh, as in minor-key salsa.",
-      "degrees": [
+    "id": "world",
+    "name": "WORLD",
+    "about": "Salsa montunos, flamenco guitar, highlife's ringing triads and a folk drone under every chord.",
+    "version": 1,
+    "sets": [
         {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            4,
-            7,
-            10,
-            12
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        }
-      ]
-    },
-    {
-      "id": "flamenco",
-      "name": "Flamenco",
-      "group": "WORLD",
-      "about": "Open-string guitar chords for the Andalusian cadence in a minor key: Am, G, Fmaj7#11 and E with its flat nine on top.",
-      "degrees": [
-        {
-          "steps": [
-            0,
-            4,
-            7,
-            9,
-            11
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7,
-            9
-          ]
-        },
-        {
-          "steps": [
-            0,
-            4,
-            7,
-            9
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16,
-            19,
-            25
-          ]
-        },
-        {
-          "steps": [
-            0,
-            4,
-            7,
-            9,
-            10,
-            13
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            4,
-            7,
-            11
-          ]
-        }
-      ]
-    },
-    {
-      "id": "highlife",
-      "name": "Highlife",
-      "group": "WORLD",
-      "about": "Highlife and palm-wine guitar: bright triads in second inversion, the fifth under the root, with a sixth where it fits.",
-      "fit": true,
-      "all": {
-        "shapes": [
-          {
-            "steps": [
-              -3,
-              0,
-              2,
-              5
+            "id": "montuno",
+            "name": "Montuno",
+            "group": "WORLD",
+            "about": "Salsa piano: triads with the root doubled an octave up, and V always a dominant seventh, as in minor-key salsa.",
+            "degrees": [
+                {"steps": [0, 2, 4, 7]},
+                {"steps": [0, 2, 4, 7]},
+                {"steps": [0, 2, 4, 7]},
+                {"steps": [0, 2, 4, 7]},
+                {"semitones": [0, 4, 7, 10, 12]},
+                {"steps": [0, 2, 4, 7]},
+                {"steps": [0, 2, 4, 7]}
             ]
-          },
-          {
-            "steps": [
-              -3,
-              0,
-              2,
-              4,
-              7
+        },
+        {
+            "id": "flamenco",
+            "name": "Flamenco",
+            "group": "WORLD",
+            "about": "Open-string guitar chords for the Andalusian cadence in a minor key: Am, G, Fmaj7#11 and E with its flat nine on top.",
+            "degrees": [
+                {"steps": [0, 4, 7, 9, 11]},
+                {"steps": [0, 2, 4, 7]},
+                {"steps": [0, 2, 4, 7, 9]},
+                {"steps": [0, 4, 7, 9]},
+                {"semitones": [0, 7, 12, 16, 19, 25]},
+                {"steps": [0, 4, 7, 9, 10, 13]},
+                {"steps": [0, 2, 4, 7, 11]}
             ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "drone",
-      "name": "Drone",
-      "group": "WORLD",
-      "about": "Folk drone: the key's root and fifth held low, as bagpipes and hurdy-gurdies do, under each degree's triad.",
-      "degrees": [
-        {
-          "steps": [
-            -7,
-            -3,
-            0,
-            2,
-            4
-          ]
         },
         {
-          "steps": [
-            -8,
-            -4,
-            0,
-            2,
-            4
-          ]
+            "id": "highlife",
+            "name": "Highlife",
+            "group": "WORLD",
+            "about": "Highlife and palm-wine guitar: bright triads in second inversion, the fifth under the root, with a sixth where it fits.",
+            "fit": true,
+            "all": {"shapes": [{"steps": [-3, 0, 2, 5]}, {"steps": [-3, 0, 2, 4, 7]}]}
         },
         {
-          "steps": [
-            -9,
-            -5,
-            0,
-            2,
-            4
-          ]
-        },
-        {
-          "steps": [
-            -10,
-            -6,
-            0,
-            2,
-            4
-          ]
-        },
-        {
-          "steps": [
-            -11,
-            -7,
-            0,
-            2,
-            4
-          ]
-        },
-        {
-          "steps": [
-            -12,
-            -8,
-            0,
-            2,
-            4
-          ]
-        },
-        {
-          "steps": [
-            -13,
-            -9,
-            0,
-            2,
-            4
-          ]
+            "id": "drone",
+            "name": "Drone",
+            "group": "WORLD",
+            "about": "Folk drone: the key's root and fifth held low, as bagpipes and hurdy-gurdies do, under each degree's triad.",
+            "degrees": [
+                {"steps": [-7, -3, 0, 2, 4]},
+                {"steps": [-8, -4, 0, 2, 4]},
+                {"steps": [-9, -5, 0, 2, 4]},
+                {"steps": [-10, -6, 0, 2, 4]},
+                {"steps": [-11, -7, 0, 2, 4]},
+                {"steps": [-12, -8, 0, 2, 4]},
+                {"steps": [-13, -9, 0, 2, 4]}
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }

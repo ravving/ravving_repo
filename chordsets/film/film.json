@@ -1,152 +1,45 @@
 {
-  "id": "film",
-  "name": "FILM",
-  "about": "Dream sequences, spy noir and heroic major chords on every root.",
-  "version": 1,
-  "sets": [
-    {
-      "id": "whole-tone",
-      "name": "Whole Tone",
-      "group": "FILM",
-      "about": "Debussy's whole-tone planing, the film dream: an augmented ninth chord moved whole onto every degree.",
-      "all": {
-        "semitones": [
-          0,
-          4,
-          8,
-          10,
-          14
-        ]
-      }
-    },
-    {
-      "id": "noir",
-      "name": "Noir",
-      "group": "FILM",
-      "about": "Spy and noir in a minor key: the Bond chord (minor with major seventh and ninth) on I, a minor sixth on IV, a flat-nine dominant on V.",
-      "degrees": [
+    "id": "film",
+    "name": "FILM",
+    "about": "Dream sequences, spy noir and heroic major chords on every root.",
+    "version": 1,
+    "sets": [
         {
-          "semitones": [
-            0,
-            3,
-            7,
-            11,
-            14
-          ]
+            "id": "whole-tone",
+            "name": "Whole Tone",
+            "group": "FILM",
+            "about": "Debussy's whole-tone planing, the film dream: an augmented ninth chord moved whole onto every degree.",
+            "all": {"semitones": [0, 4, 8, 10, 14]}
         },
         {
-          "steps": [
-            0,
-            2,
-            4,
-            6
-          ]
+            "id": "noir",
+            "name": "Noir",
+            "group": "FILM",
+            "about": "Spy and noir in a minor key: the Bond chord (minor with major seventh and ninth) on I, a minor sixth on IV, a flat-nine dominant on V.",
+            "degrees": [
+                {"semitones": [0, 3, 7, 11, 14]},
+                {"steps": [0, 2, 4, 6]},
+                {"semitones": [0, 4, 8, 11]},
+                {"semitones": [0, 3, 7, 9]},
+                {"semitones": [0, 4, 10, 13]},
+                {"steps": [0, 2, 6, 10]},
+                {"semitones": [0, 3, 6, 9]}
+            ]
         },
         {
-          "semitones": [
-            0,
-            4,
-            8,
-            11
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            3,
-            7,
-            9
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            4,
-            10,
-            13
-          ]
-        },
-        {
-          "steps": [
-            0,
-            2,
-            6,
-            10
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            3,
-            6,
-            9
-          ]
+            "id": "epic",
+            "name": "Epic",
+            "group": "FILM",
+            "about": "Heroic film harmony: I as the key has it, every other degree a major chord, so III and VI become chromatic mediants.",
+            "degrees": [
+                {"steps": [0, 4, 7, 9]},
+                {"semitones": [0, 7, 12, 16]},
+                {"semitones": [0, 7, 12, 16]},
+                {"semitones": [0, 7, 12, 16]},
+                {"semitones": [0, 7, 12, 16]},
+                {"semitones": [0, 7, 12, 16]},
+                {"semitones": [0, 7, 12, 16]}
+            ]
         }
-      ]
-    },
-    {
-      "id": "epic",
-      "name": "Epic",
-      "group": "FILM",
-      "about": "Heroic film harmony: I as the key has it, every other degree a major chord, so III and VI become chromatic mediants.",
-      "degrees": [
-        {
-          "steps": [
-            0,
-            4,
-            7,
-            9
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        },
-        {
-          "semitones": [
-            0,
-            7,
-            12,
-            16
-          ]
-        }
-      ]
-    }
-  ]
+    ]
 }
