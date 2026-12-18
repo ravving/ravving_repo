@@ -1,0 +1,196 @@
+{
+  "about": "a broken radio: squeezed into a tinny band, crushed, fading in and out, tuning across stations",
+  "group": "drive",
+  "id": "shortwave",
+  "level": -1,
+  "modes": [
+    "guitar",
+    "voice",
+    "line"
+  ],
+  "name": "SHORTWAVE",
+  "pedals": [
+    {
+      "knobs": {
+        "THRESHOLD": 0.3
+      },
+      "on": true,
+      "pedal": "gate"
+    },
+    {
+      "colour": "#8b5a2b",
+      "knobs": {
+        "HIGH": 0.2,
+        "HONK": 0.45,
+        "LOW": 0.55
+      },
+      "name": "AM 530",
+      "on": true,
+      "pedal": "band",
+      "scenes": [
+        {
+          "knobs": {
+            "HIGH": 0.2,
+            "HONK": 0.45,
+            "LOW": 0.55
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "HIGH": 0.2,
+            "HONK": 0.45,
+            "LOW": 0.55
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "HIGH": 0.05,
+            "HONK": 0.8,
+            "LOW": 0.65
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "HIGH": 0.3,
+            "HONK": 0.4,
+            "LOW": 0.45
+          },
+          "on": true
+        }
+      ],
+      "sticker": "sticker-tv-cat-girl"
+    },
+    {
+      "knobs": {
+        "DUTY": 0.55,
+        "MIX": 0.8,
+        "PATTERN": 0.286
+      },
+      "on": true,
+      "pedal": "slice-fx",
+      "scenes": [
+        {
+          "knobs": {
+            "DUTY": 0.55,
+            "MIX": 0.8,
+            "PATTERN": 0.286
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DUTY": 0.35,
+            "MIX": 1,
+            "PATTERN": 0.429
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DUTY": 0.7,
+            "MIX": 0.7,
+            "PATTERN": 0
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DUTY": 0.6,
+            "MIX": 0.85,
+            "PATTERN": 1
+          },
+          "on": true
+        }
+      ]
+    },
+    {
+      "knobs": {
+        "DUTY": 0.3,
+        "MIX": 0.9,
+        "PATTERN": 0.6
+      },
+      "on": false,
+      "pedal": "pulse",
+      "scenes": [
+        {
+          "knobs": {
+            "DUTY": 0.3,
+            "MIX": 0.9,
+            "PATTERN": 0.6
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "DUTY": 0.3,
+            "MIX": 0.9,
+            "PATTERN": 0.6
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DUTY": 0.3,
+            "MIX": 0.9,
+            "PATTERN": 0.6
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "DUTY": 0.3,
+            "MIX": 0.9,
+            "PATTERN": 0.6
+          },
+          "on": false
+        }
+      ]
+    },
+    {
+      "knobs": {
+        "MIX": 0.2,
+        "REPEATS": 0.2,
+        "TIME": 0
+      },
+      "on": true,
+      "pedal": "tape",
+      "scenes": [
+        {
+          "knobs": {
+            "MIX": 0.2,
+            "REPEATS": 0.2,
+            "TIME": 0
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.2,
+            "REPEATS": 0.2,
+            "TIME": 0
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.4,
+            "REPEATS": 0.6,
+            "TIME": 0.5
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.35,
+            "REPEATS": 0.5,
+            "TIME": 0.25
+          },
+          "on": true
+        }
+      ]
+    }
+  ]
+}

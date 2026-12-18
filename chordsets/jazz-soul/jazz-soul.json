@@ -1,0 +1,479 @@
+{
+  "id": "jazz-soul",
+  "name": "JAZZ & SOUL",
+  "about": "Bebop shells, modal fourths, bossa, gospel and blues: how jazz and soul players voice each degree.",
+  "version": 1,
+  "sets": [
+    {
+      "id": "shells",
+      "name": "Shells",
+      "group": "JAZZ & SOUL",
+      "about": "Bebop's three-note shells, root-seventh-third and root-third-seventh in turn, so a II-V-I moves by step.",
+      "degrees": [
+        {
+          "steps": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "steps": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "steps": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "steps": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "steps": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "steps": [
+            0,
+            6,
+            9
+          ]
+        },
+        {
+          "steps": [
+            0,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "so-what",
+      "name": "So What",
+      "group": "JAZZ & SOUL",
+      "about": "Modal jazz: three fourths and a third stacked in the scale, the Kind of Blue chord on every degree.",
+      "fit": true,
+      "all": {
+        "shapes": [
+          {
+            "steps": [
+              0,
+              3,
+              6,
+              9,
+              11
+            ]
+          },
+          {
+            "steps": [
+              0,
+              3,
+              6,
+              9
+            ]
+          },
+          {
+            "steps": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bossa",
+      "name": "Bossa",
+      "group": "JAZZ & SOUL",
+      "about": "Bossa nova: 6/9 on the major chords, minor ninths, a thirteenth on V.",
+      "fit": true,
+      "degrees": [
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                12
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                8
+              ]
+            },
+            {
+              "steps": [
+                0,
+                2,
+                6,
+                10
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gospel",
+      "name": "Gospel",
+      "group": "JAZZ & SOUL",
+      "about": "Gospel keys: an octave in the left hand, ninths and elevenths in the right, III as a 7#9 into VI and V as a 9sus.",
+      "fit": true,
+      "degrees": [
+        {
+          "steps": [
+            0,
+            7,
+            9,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                7,
+                9,
+                13,
+                15,
+                17
+              ]
+            },
+            {
+              "steps": [
+                0,
+                7,
+                9,
+                11,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            12,
+            16,
+            22,
+            27
+          ]
+        },
+        {
+          "steps": [
+            0,
+            7,
+            9,
+            11,
+            13,
+            17
+          ]
+        },
+        {
+          "steps": [
+            0,
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                7,
+                9,
+                13,
+                15,
+                17
+              ]
+            },
+            {
+              "steps": [
+                0,
+                7,
+                9,
+                11,
+                13,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "steps": [
+            0,
+            7,
+            9,
+            11,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blues",
+      "name": "Blues",
+      "group": "JAZZ & SOUL",
+      "about": "A dominant on every degree, as the blues has it: ninths, and the 7#9 'Hendrix chord' on III and V.",
+      "degrees": [
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            14
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            14
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            15
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            14
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            15
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            14
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            4,
+            10,
+            14
+          ]
+        }
+      ]
+    }
+  ]
+}

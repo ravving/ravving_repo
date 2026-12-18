@@ -4,7 +4,7 @@ This page is for contributors working on catalog generation or publication. To a
 
 ## Sources and generated files
 
-Entries live in `packs/`, `patterns/`, `sounds/`, `templates/`, `skins/`, `icons/`, `soundfonts/` and `projects/`. A category directory may be absent when it has no entries.
+Entries live in `packs/`, `patterns/`, `sounds/`, `templates/`, `skins/`, `icons/`, `soundfonts/`, `projects/`, `chordsets/` and `rigs/`. A category directory may be absent when it has no entries.
 
 Each entry's `meta.json` supplies its ID, type, display name, version and optional descriptive fields. The [metadata schema](schemas/meta.schema.json) describes these fields. [The validator](tools/validate.py) also checks file formats, paths, size limits and repository-wide ID uniqueness.
 
@@ -27,6 +27,10 @@ A pattern entry or a pack can include a `presets` list in the generated index. I
 Templates are listed there too. A template record has `type: "template"`, tempo/key information and an empty library. This lets the templates dialog offer them separately from instrument patterns.
 
 These are generated records, not fields to copy into an entry's `meta.json`. Inspect a generated `index.json` when working on the consumer format.
+
+## Chord sets and rigs inline
+
+A `chordset` entry's index record carries its sets (`sets`, as its file has them) and a `rig` entry's carries the rig (`rig`). Both are small, so ravving's chord sets and rigs dialogs list them, show their chords or pedals, and play one straight from the catalog, offline too once it has been fetched. **GET MORE** still downloads the entry's file, checked by its SHA-256, to keep it on the device.
 
 ## Build a local preview
 

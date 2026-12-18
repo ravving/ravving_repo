@@ -1,0 +1,19 @@
+{
+  "id": "world",
+  "type": "chordset",
+  "name": "WORLD",
+  "about": "Salsa montunos, flamenco guitar, highlife's ringing triads and a folk drone under every chord.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "latin",
+    "flamenco",
+    "afrobeat",
+    "drone"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "world.json"
+  ]
+}

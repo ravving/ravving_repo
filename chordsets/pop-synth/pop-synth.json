@@ -1,0 +1,213 @@
+{
+  "id": "pop-synth",
+  "name": "POP & SYNTH",
+  "about": "City pop's royal road, Steely Dan's mu chords, open fifths for synth pads and the dub techno stab.",
+  "version": 1,
+  "sets": [
+    {
+      "id": "city-pop",
+      "name": "City Pop",
+      "group": "POP & SYNTH",
+      "about": "City pop and J-pop, in a major key: Rhodes ninths over the root, III as a dominant into VI, V as IV over V.",
+      "fit": true,
+      "degrees": [
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                6,
+                8,
+                9,
+                11
+              ]
+            },
+            {
+              "steps": [
+                0,
+                6,
+                9,
+                11,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                6,
+                8,
+                9,
+                11
+              ]
+            },
+            {
+              "steps": [
+                0,
+                6,
+                9,
+                11,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "semitones": [
+            0,
+            10,
+            16,
+            20
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                6,
+                8,
+                9,
+                11
+              ]
+            },
+            {
+              "steps": [
+                0,
+                6,
+                9,
+                11,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "steps": [
+            0,
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "shapes": [
+            {
+              "steps": [
+                0,
+                6,
+                8,
+                9,
+                11
+              ]
+            },
+            {
+              "steps": [
+                0,
+                6,
+                9,
+                11,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "steps": [
+            0,
+            6,
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mu",
+      "name": "Mu",
+      "group": "POP & SYNTH",
+      "about": "Steely Dan's mu major: the root low, then the second, third and fifth with the second and third a tone apart; minor elevenths elsewhere.",
+      "fit": true,
+      "all": {
+        "shapes": [
+          {
+            "steps": [
+              0,
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "steps": [
+              0,
+              9,
+              10,
+              13
+            ]
+          },
+          {
+            "steps": [
+              0,
+              6,
+              9,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fifths",
+      "name": "Fifths",
+      "group": "POP & SYNTH",
+      "about": "Stacked fifths, no third: root, fifth, ninth and thirteenth for wide synthwave and ambient pads; bare fifths where the scale has none.",
+      "fit": true,
+      "all": {
+        "shapes": [
+          {
+            "steps": [
+              0,
+              4,
+              8,
+              12
+            ]
+          },
+          {
+            "steps": [
+              0,
+              4,
+              8
+            ]
+          },
+          {
+            "semitones": [
+              0,
+              7,
+              12,
+              19
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dub-chord",
+      "name": "Dub Chord",
+      "group": "POP & SYNTH",
+      "about": "Dub techno's chord memory: one minor seventh moved whole onto every degree, out of the key on purpose.",
+      "all": {
+        "semitones": [
+          0,
+          3,
+          7,
+          10
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pop-synth",
+  "type": "chordset",
+  "name": "POP & SYNTH",
+  "about": "City pop's royal road, Steely Dan's mu chords, open fifths for synth pads and the dub techno stab.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "city pop",
+    "synth pop",
+    "dub",
+    "quartal"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "pop-synth.json"
+  ]
+}

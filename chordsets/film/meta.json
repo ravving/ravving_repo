@@ -1,0 +1,19 @@
+{
+  "id": "film",
+  "type": "chordset",
+  "name": "FILM",
+  "about": "Dream sequences, spy noir and heroic major chords on every root.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "film",
+    "noir",
+    "whole tone",
+    "epic"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "film.json"
+  ]
+}

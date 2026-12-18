@@ -1,0 +1,190 @@
+{
+  "about": "the sound lifted out of the room: smeared octaves, backwards echoes and a long, dark plate that breathes on the beat",
+  "group": "space",
+  "id": "nebula",
+  "modes": [
+    "guitar",
+    "voice",
+    "line"
+  ],
+  "name": "NEBULA",
+  "pedals": [
+    {
+      "knobs": {
+        "THRESHOLD": 0.2
+      },
+      "on": true,
+      "pedal": "gate"
+    },
+    {
+      "knobs": {
+        "SHIFT": 1,
+        "SMEAR": 0.55
+      },
+      "on": false,
+      "pedal": "octave",
+      "scenes": [
+        {
+          "knobs": {
+            "SHIFT": 1,
+            "SMEAR": 0.55
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "SHIFT": 1,
+            "SMEAR": 0.55
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "SHIFT": 0,
+            "SMEAR": 0.85
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "SHIFT": 0.667,
+            "SMEAR": 0.4
+          },
+          "on": true
+        }
+      ]
+    },
+    {
+      "knobs": {
+        "MIX": 0.5,
+        "REPEATS": 0.4,
+        "TIME": 0.667
+      },
+      "on": true,
+      "pedal": "reverse",
+      "scenes": [
+        {
+          "knobs": {
+            "MIX": 0.5,
+            "REPEATS": 0.4,
+            "TIME": 0.667
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.5,
+            "REPEATS": 0.4,
+            "TIME": 0.667
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.6,
+            "REPEATS": 0.55,
+            "TIME": 1
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "MIX": 0.45,
+            "REPEATS": 0.35,
+            "TIME": 0.333
+          },
+          "on": true
+        }
+      ]
+    },
+    {
+      "colour": "#3d2b6b",
+      "knobs": {
+        "DECAY": 0.85,
+        "MIX": 0.6,
+        "TONE": 0.35
+      },
+      "name": "NEBULA",
+      "on": true,
+      "pedal": "plate",
+      "scenes": [
+        {
+          "knobs": {
+            "DECAY": 0.85,
+            "MIX": 0.6,
+            "TONE": 0.35
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DECAY": 0.85,
+            "MIX": 0.6,
+            "TONE": 0.35
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DECAY": 1,
+            "MIX": 0.7,
+            "TONE": 0.25
+          },
+          "on": true
+        },
+        {
+          "knobs": {
+            "DECAY": 0.85,
+            "MIX": 0.6,
+            "TONE": 0.35
+          },
+          "on": true
+        }
+      ],
+      "sticker": "sticker-puffer-nap-boy"
+    },
+    {
+      "knobs": {
+        "DUTY": 0.15,
+        "MIX": 0.7,
+        "PATTERN": 0.8
+      },
+      "on": false,
+      "pedal": "pulse",
+      "scenes": [
+        {
+          "knobs": {
+            "DUTY": 0.15,
+            "MIX": 0.7,
+            "PATTERN": 0.8
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "DUTY": 0.15,
+            "MIX": 0.7,
+            "PATTERN": 0.8
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "DUTY": 0.15,
+            "MIX": 0.7,
+            "PATTERN": 0.8
+          },
+          "on": false
+        },
+        {
+          "knobs": {
+            "DUTY": 0.15,
+            "MIX": 0.7,
+            "PATTERN": 0.8
+          },
+          "on": true
+        }
+      ]
+    }
+  ]
+}

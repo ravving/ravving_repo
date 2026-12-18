@@ -1,0 +1,19 @@
+{
+  "id": "shortwave",
+  "type": "rig",
+  "name": "SHORTWAVE",
+  "about": "a broken radio: squeezed into a tinny band, crushed, fading in and out, tuning across stations",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "experimental",
+    "lo-fi",
+    "radio",
+    "tape"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "shortwave.json"
+  ]
+}

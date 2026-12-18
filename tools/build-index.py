@@ -109,7 +109,9 @@ KIND_TITLES = [("pack", "Packs", "a genre's template and twenty-odd presets for 
                ("pattern", "Patterns", "single pattern presets"), ("sound", "Sounds", "saved sounds"),
                ("template", "Templates", "project templates"), ("skin", "Skins", "sets of the instruments' colours"),
                ("icons", "Icon packs", "drawings for every icon ravving shows"),
-               ("soundfont", "Soundfonts", ".sf2 and .sf3 files"), ("project", "Projects", "demo projects and .ravv bundles")]
+               ("soundfont", "Soundfonts", ".sf2 and .sf3 files"), ("project", "Projects", "demo projects and .ravv bundles"),
+               ("chordset", "Chord sets", "the chords the CHORDS keys play, a pack of sets by style"),
+               ("rig", "Rigs", "pedal boards for the guitar, a voice or a line in")]
 SITE = "https://ravving.github.io/"
 
 
@@ -149,7 +151,7 @@ def page(entries, generated):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ravving · get more</title>
-<meta name="description" content="Free packs, presets, skins, icon packs, soundfonts and projects for ravving: what the GET MORE dialog lists, to download or to contribute to.">
+<meta name="description" content="Free packs, presets, skins, icon packs, soundfonts, projects, chord sets and rigs for ravving: what the GET MORE dialog lists, to download or to contribute to.">
 <link rel="stylesheet" href="{SITE}site.css">
 <link rel="icon" type="image/png" sizes="32x32" href="{SITE}assets/favicon-32.png">
 <style>
@@ -176,7 +178,7 @@ section.wrap h2 .mono {{ margin-left: 10px; }}
   <section class="landing-hero wrap">
     <p class="landing-eyebrow mono">Free and open · {len(entries)} entries · {esc(generated[:10])}</p>
     <h1>Get more</h1>
-    <p class="lede">Packs, presets, skins, icon packs, soundfonts and projects for ravving. On your MIKO: MENU → GET MORE lists the same, and brings one in with a tap. Here, a download each; put a file on a USB stick's <code>ravving/presets</code> folder and the USB page takes it in.</p>
+    <p class="lede">Packs, presets, skins, icon packs, soundfonts, projects, chord sets and rigs for ravving. On your MIKO: MENU → GET MORE lists the same, and brings one in with a tap. Here, a download each; put a preset on a USB stick's <code>ravving/presets</code> folder and the USB page takes it in, a chord set in <code>ravving/chord-sets</code> or a rig in <code>ravving/rigs</code> and their dialogs play it from the stick.</p>
     <nav class="catalog-nav mono" aria-label="Kinds">{nav}</nav>
     <p><input class="find" type="search" placeholder="FIND · a genre, a tempo, a colour…" aria-label="Find" autocomplete="off"></p>
   </section>
@@ -245,6 +247,16 @@ def main():
                     listed["presets"] = [preset_item(source, name, f"{base}{kind}/{meta['id']}/{urllib.parse.quote(name)}")]
                 elif meta["type"] == "sound":
                     listed["group"] = validate.read_json(source).get("machine", "")
+                elif meta["type"] == "chordset":
+                    # the sets themselves: the chord sets' picker lists and plays them from the
+                    # catalog, no download
+                    document = validate.read_json(source)
+                    listed["sets"] = document.get("sets", [document])
+                    listed["count"] = len(listed["sets"])
+                elif meta["type"] == "rig":
+                    # the rig itself: the rigs' picker lists and plays it from the catalog
+                    listed["rig"] = validate.read_json(source)
+                    listed["group"] = listed["rig"].get("group", "").upper()
         listed["files"] = files
         entries.append(listed)
     index = {"schemaVersion": SCHEMA_VERSION,

@@ -1,0 +1,19 @@
+{
+  "id": "nebula",
+  "type": "rig",
+  "name": "NEBULA",
+  "about": "the sound lifted out of the room: smeared octaves, backwards echoes and a long, dark plate that breathes on the beat",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "experimental",
+    "ambient",
+    "octave",
+    "reverse"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "nebula.json"
+  ]
+}

@@ -1,6 +1,6 @@
 # Share something you made with ravving
 
-You can contribute patterns, sounds, templates, skin sets, icon packs, genre packs, soundfonts and projects. After review and a successful publication, your contribution becomes available through ravving's **GET MORE** catalog.
+You can contribute patterns, sounds, templates, skin sets, icon packs, genre packs, soundfonts, projects, chord sets and rigs. After review and a successful publication, your contribution becomes available through ravving's **GET MORE** catalog.
 
 This guide takes you through adding one entry. An **entry** is a folder containing your files and a `meta.json` file that describes them.
 
@@ -32,6 +32,8 @@ Choose the folder that matches your contribution:
 | A set of drawings for ravving's icons | `icons/` | `icons` |
 | A project JSON file or `.ravv` bundle | `projects/` | `project` |
 | A soundfont, coordinated with a maintainer | `soundfonts/` | `soundfont` |
+| Chord sets for the CHORDS keys, one set or a pack of them | `chordsets/` | `chordset` |
+| A pedal rig for the guitar, a voice or a line in | `rigs/` | `rig` |
 
 Create the category folder if it does not exist yet.
 
@@ -71,6 +73,8 @@ packs/
         templates/
           Evening House.json
 ```
+
+A chord set or a rig is one `.json` file, as ravving writes it to a USB stick (**SAVE TO STICK** in the chord sets or rigs dialog puts it in `ravving/chord-sets/` or `ravving/rigs/`). A chord-set file can hold one set, or a pack: `{"name": "FILM", "sets": [ … ]}`. Each set has an `id` of its own in the file, a `name`, and either `all` (one shape for every degree) or seven `degrees`, I to VII; a shape is `steps` (scale steps from the degree) or `semitones` (from the degree's root), at most six notes. A rig names ravving's pedals (`gate`, `plate`…) with their knobs by name, 0 to 1, its `modes` (`guitar`, `voice`, `line`) and its `group` (`clean`, `drive`, `echo`, `space`).
 
 The drum folder is **`drums`**, not `drum`. Other pattern groups are `bass`, `lead`, `chords`, `sampler` and `pads`. Packs can also contain saved sounds under `<machine>/sounds/`, skin files under `skins/` and icon packs under `icons/`, within `ravving/presets/`.
 
@@ -170,7 +174,7 @@ After the merge **and successful catalog deployment**, the entry becomes availab
 
 | Contribution | Limit |
 |---|---|
-| Each pattern, sound, template, skin or icon pack JSON file | 256 KiB (262,144 bytes) |
+| Each pattern, sound, template, skin, icon pack, chord set or rig JSON file | 256 KiB (262,144 bytes) |
 | A pack's `ravving` folder | 8 MiB total and no more than 400 files |
 | Each project JSON file or `.ravv` bundle | 64 MiB |
 | Soundfont | The contribution policy requires under 2 GB; a maintainer handles the release upload |

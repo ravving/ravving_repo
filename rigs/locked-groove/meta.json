@@ -1,0 +1,19 @@
+{
+  "id": "locked-groove",
+  "type": "rig",
+  "name": "LOCKED GROOVE",
+  "about": "a record that will not play straight: slices bounce, crush, run backwards and lock into loops on the beat",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "experimental",
+    "slicer",
+    "reverse",
+    "echo"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "locked-groove.json"
+  ]
+}

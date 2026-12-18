@@ -19,7 +19,8 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KINDS = {"packs": "pack", "patterns": "pattern", "sounds": "sound", "templates": "template",
-         "skins": "skin", "icons": "icons", "soundfonts": "soundfont", "projects": "project"}
+         "skins": "skin", "icons": "icons", "soundfonts": "soundfont", "projects": "project",
+         "chordsets": "chordset", "rigs": "rig"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 VERSION_RE = re.compile(r"^[0-9]+(\.[0-9]+){0,2}$")
 FILE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._·-]{0,127}$")
@@ -36,6 +37,13 @@ PACK_LIMIT = 8 * 1024 * 1024
 PACK_FILES = 400
 PROJECT_LIMIT = 64 * 1024 * 1024
 PRESET_GROUPS = {"drums", "bass", "lead", "chords", "sampler", "pads"}
+# a chord set: seven degrees (or one for all), each a shape of scale steps or semitones, at most
+# six notes (ravving's ChordSetLibrary); a rig: pedals of ravving's pedal library, for these sources
+CHORD_DEGREES = 7
+CHORD_NOTES = 6
+RIG_MODES = {"guitar", "voice", "line"}
+RIG_GROUPS = {"clean", "drive", "echo", "space"}
+RIG_PEDALS = 12
 # an icon pack's icons: filled paths in straight lines on a 4-16 cell grid (ravving's IconPacks)
 STRAIGHT_LINES = re.compile(r"^[MmLlHhVvZz0-9 .,\-]+$")
 
@@ -128,6 +136,101 @@ def preset_document(path, wanted, errors, entry):
                     fail(errors, entry, f"{path.name}: {name} must be a path in straight lines (M L H V Z)")
 
 
+def check_shape(shape, where, errors, entry):
+    """One chord shape: steps or semitones, whole numbers, at most six notes."""
+    keys = [key for key in ("steps", "semitones") if key in shape]
+    if len(keys) != 1:
+        return fail(errors, entry, f"{where}: a shape is steps or semitones")
+    notes = shape[keys[0]]
+    if not isinstance(notes, list) or not 2 <= len(notes) <= CHORD_NOTES or any(not isinstance(n, int) or not -24 <= n <= 36 for n in notes):
+        fail(errors, entry, f"{where}: {keys[0]} must be 2 to {CHORD_NOTES} whole numbers")
+
+
+def check_degree(degree, where, errors, entry):
+    """A degree: one shape, or its shapes in order (with fit, the first that fits plays)."""
+    if not isinstance(degree, dict):
+        return fail(errors, entry, f"{where}: a degree is an object")
+    if "shapes" in degree:
+        shapes = degree["shapes"]
+        if not isinstance(shapes, list) or not shapes:
+            return fail(errors, entry, f"{where}: shapes is a list")
+        for i, shape in enumerate(shapes):
+            check_shape(shape if isinstance(shape, dict) else {}, f"{where} shape {i + 1}", errors, entry)
+    else:
+        check_shape(degree, where, errors, entry)
+    if "fit" in degree and not isinstance(degree["fit"], bool):
+        fail(errors, entry, f"{where}: fit is true or false")
+
+
+def check_chordset(path, errors, entry):
+    """A chord-set file: a pack's sets (or one set), each whole."""
+    try:
+        document = read_json(path)
+    except (OSError, ValueError) as error:
+        return fail(errors, entry, f"{path.name}: not JSON ({error})")
+    if not isinstance(document, dict):
+        return fail(errors, entry, f"{path.name}: not a chord-set file")
+    sets = document.get("sets", [document])
+    if not isinstance(sets, list) or not sets:
+        return fail(errors, entry, f"{path.name}: holds no set")
+    ids = set()
+    for chord_set in sets:
+        if not isinstance(chord_set, dict):
+            fail(errors, entry, f"{path.name}: a set is an object")
+            continue
+        sid = chord_set.get("id", "")
+        where = f"{path.name} {sid or '?'}"
+        if not ID_RE.match(str(sid)) or sid in ids:
+            fail(errors, entry, f"{where}: each set has an id of its own (lower case, digits, dashes)")
+        ids.add(sid)
+        if not isinstance(chord_set.get("name"), str) or not chord_set["name"].strip() or len(chord_set["name"]) > 32:
+            fail(errors, entry, f"{where}: a set has a name (32 characters at most)")
+        if "about" in chord_set and (not isinstance(chord_set["about"], str) or len(chord_set["about"]) > 240):
+            fail(errors, entry, f"{where}: about is one line (240 characters at most)")
+        if ("all" in chord_set) == ("degrees" in chord_set):
+            fail(errors, entry, f"{where}: a set gives all, or its {CHORD_DEGREES} degrees")
+        elif "all" in chord_set:
+            check_degree(chord_set["all"], f"{where} all", errors, entry)
+        elif not isinstance(chord_set["degrees"], list) or len(chord_set["degrees"]) != CHORD_DEGREES:
+            fail(errors, entry, f"{where}: degrees lists {CHORD_DEGREES}, I to VII")
+        else:
+            for i, degree in enumerate(chord_set["degrees"]):
+                check_degree(degree, f"{where} degree {i + 1}", errors, entry)
+
+
+def check_rig(path, errors, entry):
+    """A rig file, as ravving keeps a rig of the user's: its name, sources and pedals."""
+    try:
+        rig = read_json(path)
+    except (OSError, ValueError) as error:
+        return fail(errors, entry, f"{path.name}: not JSON ({error})")
+    if not isinstance(rig, dict):
+        return fail(errors, entry, f"{path.name}: not a rig file")
+    if not isinstance(rig.get("name"), str) or not rig["name"].strip() or len(rig["name"]) > 32:
+        fail(errors, entry, f"{path.name}: a rig has a name (32 characters at most)")
+    modes = rig.get("modes", [])
+    if not isinstance(modes, list) or any(m not in RIG_MODES for m in modes):
+        fail(errors, entry, f"{path.name}: modes are among {', '.join(sorted(RIG_MODES))}")
+    if "group" in rig and rig["group"] not in RIG_GROUPS:
+        fail(errors, entry, f"{path.name}: group is one of {', '.join(sorted(RIG_GROUPS))}")
+    if "level" in rig and (not isinstance(rig["level"], (int, float)) or not -24 <= rig["level"] <= 12):
+        fail(errors, entry, f"{path.name}: level is in dB, -24 to 12")
+    pedals = rig.get("pedals")
+    if not isinstance(pedals, list) or not 1 <= len(pedals) <= RIG_PEDALS:
+        return fail(errors, entry, f"{path.name}: a rig has 1 to {RIG_PEDALS} pedals")
+    for i, pedal in enumerate(pedals):
+        if not isinstance(pedal, dict) or not isinstance(pedal.get("pedal"), str) or not ID_RE.match(pedal["pedal"]):
+            fail(errors, entry, f"{path.name} pedal {i + 1}: names a pedal of ravving's library")
+            continue
+        scenes = pedal.get("scenes", [])
+        if not isinstance(scenes, list) or len(scenes) > 4:
+            fail(errors, entry, f"{path.name} pedal {i + 1}: at most 4 scenes")
+        for knobs in [pedal.get("knobs", {})] + [s.get("knobs", {}) for s in scenes if isinstance(s, dict)]:
+            if not isinstance(knobs, dict) or any(not isinstance(k, (int, float)) or not 0 <= k <= 1 for k in knobs.values()):
+                fail(errors, entry, f"{path.name} pedal {i + 1}: knobs by name, each 0 to 1")
+                break
+
+
 def check_pack(folder, errors, entry):
     """A stick's layout: ravving/presets/<group>/patterns/*.json and templates/*.json."""
     presets = folder / "presets"
@@ -207,6 +310,17 @@ def check_files(meta, entry_dir, errors):
                 fail(errors, entry, f"{name}: over {PRESET_LIMIT // 1024} KB")
             else:
                 preset_document(path, kind, errors, entry)
+        elif kind in ("chordset", "rig"):
+            if not path.is_file() or path.suffix != ".json":
+                fail(errors, entry, f"{name}: a {kind} is one .json file")
+            elif len(files) != 1:
+                fail(errors, entry, f"a {kind} entry ships one file")
+            elif path.stat().st_size > PRESET_LIMIT:
+                fail(errors, entry, f"{name}: over {PRESET_LIMIT // 1024} KB")
+            elif kind == "chordset":
+                check_chordset(path, errors, entry)
+            else:
+                check_rig(path, errors, entry)
         elif kind == "project":
             if not path.is_file() or path.suffix not in (".ravv", ".json"):
                 fail(errors, entry, f"{name}: a project is a .ravv bundle or a .json file")

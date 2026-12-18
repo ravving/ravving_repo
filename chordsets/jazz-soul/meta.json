@@ -1,0 +1,20 @@
+{
+  "id": "jazz-soul",
+  "type": "chordset",
+  "name": "JAZZ & SOUL",
+  "about": "Bebop shells, modal fourths, bossa, gospel and blues: how jazz and soul players voice each degree.",
+  "author": "ravving",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "tags": [
+    "jazz",
+    "soul",
+    "gospel",
+    "bossa",
+    "blues"
+  ],
+  "minAppVersion": "0.7.0",
+  "files": [
+    "jazz-soul.json"
+  ]
+}

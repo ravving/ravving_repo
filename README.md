@@ -1,6 +1,6 @@
 # The ravving community catalog
 
-Patterns, sounds, templates, skins, icon packs and projects to use with ravving on your MIKO. This repository supplies the content listed in ravving's **GET MORE** dialog.
+Patterns, sounds, templates, skins, icon packs, projects, chord sets and rigs to use with ravving on your MIKO. This repository supplies the content listed in ravving's **GET MORE** dialog.
 
 ravving is the groovebox app; this repository holds downloadable content for it. The app's source is in [ravving/ravving](https://github.com/ravving/ravving).
 
@@ -24,6 +24,8 @@ You can also [browse the web catalog](https://ravving.github.io/ravving_repo/). 
 | Icon packs | Drawings for every icon ravving shows. |
 | Soundfonts | Instrument or drum sounds in `.sf2` or `.sf3` format. |
 | Projects | Projects to open and explore; `.ravv` bundles can include their samples. |
+| Chord sets | The chords the CHORDS keys play, in packs by style: jazz and soul, world, pop and synth, film. |
+| Rigs | Pedal boards for LIVE IN, TAPE and the RECORDER: a guitar, a voice or a line in. |
 
 The repository supports all these categories; the available entries may change over time.
 
